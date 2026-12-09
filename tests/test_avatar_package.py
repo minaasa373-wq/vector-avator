@@ -57,7 +57,7 @@ def test_validate_reports_bad_values():
 def test_sample_has_persona_and_acting():
     raw = json.loads(PKG.path_of("usagi").read_text())
     assert raw["persona"]["examples"] and raw["acting"]
-    assert PKG.load("usagi")["voice"]["ja"]["engine"] == "files"
+    assert PKG.load("usagi")["voice"]["ja"]["engine"] in PKG.ENGINES   # usagi now reads with Irodori-TTS (command)
 
 
 def test_tts_args_use_the_copied_voice(tmp_path, monkeypatch):
