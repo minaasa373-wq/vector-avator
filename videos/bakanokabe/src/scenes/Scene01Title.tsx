@@ -29,7 +29,7 @@ export const Scene01Title: React.FC = () => (
         <div style={{fontSize: 92, lineHeight: 1.2, whiteSpace: 'nowrap'}}>1分でわかる</div>
       </Write>
       <Write delay={34} dur={30}>
-        <div style={{fontSize: 168, lineHeight: 1.25, whiteSpace: 'nowrap', marginLeft: -24}}>「バカの壁」</div>
+        <div style={{fontSize: 136, lineHeight: 1.25, whiteSpace: 'nowrap', marginLeft: -20}}>「バカの壁」</div>
       </Write>
       <FloatIn delay={66} distance={16}>
         <div style={{fontSize: 44, color: C.inkSub, marginTop: 18, whiteSpace: 'nowrap'}}>養老孟司（新潮新書）の要点</div>
