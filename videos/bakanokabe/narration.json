@@ -1,0 +1,14 @@
+{
+  "speaker": null,
+  "speakerName": "ラビ（Irodori-TTS・vector-avator の usagi）",
+  "lines": [
+    "こんにちは、ラビです。今日は養老孟司さんの『バカの壁』を、1分で解説します。",
+    "バカの壁とは、知りたくないことに自分で壁をつくって、耳をふさいでしまうこと。だから『話せばわかる』は、大うそです。",
+    "出産のドキュメンタリーを学生に見せると、女子は『発見があった』、男子は『知ってることばかり』。同じ映像でも、受け取り方はまるで違います。",
+    "養老さんは、これをy＝axで表しました。aは、その人にとっての『現実の重み』。aがゼロなら、何を聞いても反応はゼロです。",
+    "つまり、『わかっている』と思った時がいちばん危ない。……と、わかった顔で話している私も、たぶん壁の内側です。"
+  ],
+  "readings": {},
+  "accents": {},
+  "note": "声は vector-avator の tools/explainer/tts.py で作る（data/explainer/samples/bakanokabe）。ここの lines は確認用の写し。public/voice は scripts/rabi_sync.py が作る"
+}

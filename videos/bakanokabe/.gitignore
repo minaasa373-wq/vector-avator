@@ -1,0 +1,10 @@
+node_modules/
+out/
+# BGM（DOVA-SYNDROME の曲は再配布しない。手元に置いて使う）
+public/bgm/*.mp3
+# 生成物：効果音（npm run sfx）、声とラビの映像（scripts/rabi_sync.py）
+public/sfx/
+public/voice/*.wav
+public/rabi/
+storyboard/storyboard.png
+public/voice/durations.json
