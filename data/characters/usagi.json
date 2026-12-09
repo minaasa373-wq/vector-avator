@@ -73,7 +73,16 @@
   },
   "voice": {
     "ja": {
-      "engine": "files"
+      "engine": "command",
+      "command": [
+        "uv", "run", "--no-sync", "--directory", "C:/Users/minaa/Irodori-TTS",
+        "python", "infer.py",
+        "--hf-checkpoint", "Aratako/Irodori-TTS-v5-Small",
+        "--ref-wav", "C:/Users/minaa/vector-avator/boyish_voice.wav",
+        "--seed", "{seed}",
+        "--text", "{text}",
+        "--output-wav", "{out}"
+      ]
     },
     "timing": {
       "maxPause": 0.4

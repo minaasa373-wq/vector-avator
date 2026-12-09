@@ -16,6 +16,9 @@ public/audio/
 public/characters/*/vector/build/
 public/characters/*/vector/preview.png
 
+# voice reference audio kept at the top of the checkout (never committed)
+/*.wav
+
 # secrets and environment
 .env
 .env.*
